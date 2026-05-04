@@ -70,9 +70,9 @@ export default function SiteNavbar() {
               Sign In
             </button>
           ) : (
-            <div className="d-flex align-items-center gap-2">
+            <div className="nav-user-actions d-flex align-items-center gap-2">
               <NotificationBell />
-              <div className="dropdown">
+              <div className="dropdown user-menu-dropdown">
                 <button className="btn btn-dark dropdown-toggle px-4" type="button" data-bs-toggle="dropdown">
                   {displayName}
                 </button>

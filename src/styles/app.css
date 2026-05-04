@@ -2323,3 +2323,525 @@ html.theme-dark .notification-modal h4{
     scroll-behavior: auto !important;
   }
 }
+
+
+/* =======================
+   Mobile notification bell fix
+   ======================= */
+.nav-user-actions{
+  flex-wrap: nowrap;
+}
+
+.notification-bell-btn{
+  width: 42px !important;
+  height: 42px !important;
+  min-width: 42px !important;
+  border-radius: 14px !important;
+  padding: 0 !important;
+  display: grid !important;
+  place-items: center !important;
+  line-height: 1 !important;
+}
+
+.notification-bell-btn i{
+  font-size: 17px;
+  line-height: 1;
+}
+
+.notification-bell-wrap{
+  position: relative;
+  z-index: 99999 !important;
+}
+
+.notification-panel{
+  z-index: 999999 !important;
+}
+
+@media (max-width: 991px){
+  .navbar-collapse{
+    padding-top: 14px;
+  }
+
+  .nav-user-actions{
+    width: 100%;
+    justify-content: flex-start;
+    align-items: center !important;
+    gap: 10px !important;
+    padding: 10px 0 2px;
+  }
+
+  .nav-user-actions .user-menu-dropdown{
+    flex: 1;
+    min-width: 0;
+  }
+
+  .nav-user-actions .user-menu-dropdown > .btn{
+    width: 100%;
+    max-width: 220px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .notification-bell-wrap{
+    flex: 0 0 auto;
+  }
+
+  .notification-bell-btn{
+    width: 44px !important;
+    height: 44px !important;
+    min-width: 44px !important;
+    border-radius: 14px !important;
+    background: #071833 !important;
+    color: #ffffff !important;
+    border: 1px solid rgba(255,255,255,0.18) !important;
+  }
+
+  .notification-badge{
+    top: -7px !important;
+    right: -7px !important;
+    z-index: 2;
+  }
+
+  .notification-panel{
+    position: fixed !important;
+    top: 78px !important;
+    left: 12px !important;
+    right: 12px !important;
+    width: auto !important;
+    max-width: none !important;
+    transform: none !important;
+    margin: 0 !important;
+    border-radius: 18px !important;
+  }
+
+  .notification-list{
+    max-height: 58vh !important;
+  }
+}
+
+@media (max-width: 420px){
+  .nav-user-actions .user-menu-dropdown > .btn{
+    max-width: 180px;
+    padding-inline: 14px !important;
+  }
+
+  .notification-panel{
+    top: 72px !important;
+    left: 8px !important;
+    right: 8px !important;
+  }
+}
+
+
+/* =========================================================
+   Global responsive polish
+   Makes the website stable on mobile, tablet, laptop, desktop
+   ========================================================= */
+
+html,
+body,
+#root {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+img,
+svg,
+video,
+canvas,
+iframe {
+  max-width: 100%;
+}
+
+button,
+input,
+select,
+textarea {
+  max-width: 100%;
+}
+
+.container {
+  max-width: 1180px;
+}
+
+/* Navbar responsive */
+.navbar {
+  min-height: 68px;
+}
+
+.navbar-brand {
+  white-space: nowrap;
+}
+
+.navbar .dropdown-menu {
+  z-index: 99999;
+}
+
+/* Hero responsive stability */
+.hero-banner-frame {
+  height: clamp(210px, 43vh, 430px) !important;
+}
+
+.hero-banner-img {
+  object-fit: contain !important;
+  object-position: center center !important;
+}
+
+/* Cards and sections */
+.dash-card,
+.settings-card,
+.settings-dropdown-card,
+.provide-card,
+.discussion-card,
+.auth-card,
+.course-card,
+.pd-course-card,
+.sidebar-box {
+  max-width: 100%;
+}
+
+.table-responsive {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Course page */
+.course-title {
+  overflow-wrap: anywhere;
+}
+
+.md-content,
+.md-content-fullpage {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.md-content img,
+.md-content-fullpage img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Modals */
+.modal-dialog {
+  max-width: min(94vw, 820px);
+}
+
+.modal-content {
+  max-height: 92vh;
+}
+
+.modal-body {
+  overflow-y: auto;
+}
+
+/* Auth page responsive */
+.auth-layout {
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.right-panel,
+.left-aside {
+  min-width: 0;
+}
+
+/* Admin/instructor dashboards */
+.admin-page,
+.instructor-page,
+.settings-page,
+.profile-page,
+.course-page {
+  overflow-x: hidden;
+}
+
+.admin-page .table,
+.instructor-page .table {
+  min-width: 720px;
+}
+
+/* Notification panel should always stay visible */
+.notification-panel {
+  z-index: 999999 !important;
+}
+
+/* Large tablets */
+@media (max-width: 1199px) {
+  .container {
+    max-width: 960px;
+  }
+
+  .hero-banner-frame {
+    height: clamp(210px, 38vh, 380px) !important;
+  }
+}
+
+/* Tablets */
+@media (max-width: 991px) {
+  .container {
+    max-width: 100%;
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+
+  .navbar .container {
+    align-items: center;
+  }
+
+  .navbar-collapse {
+    background: #fff;
+    border-radius: 18px;
+    margin-top: 12px;
+    padding: 14px 16px;
+    box-shadow: 0 18px 45px rgba(16, 24, 40, 0.10);
+  }
+
+  .navbar-nav {
+    gap: 2px !important;
+  }
+
+  .navbar-nav .nav-link {
+    padding: 10px 0;
+  }
+
+  .nav-user-actions {
+    width: 100%;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+  }
+
+  .hero-banner-frame {
+    height: clamp(190px, 34vh, 330px) !important;
+  }
+
+  .course-hero {
+    padding: 44px 0 !important;
+  }
+
+  .course-title {
+    font-size: clamp(28px, 5vw, 42px) !important;
+  }
+
+  .settings-top,
+  .pro-settings-top {
+    flex-direction: column;
+    align-items: flex-start !important;
+  }
+
+  .settings-top > .btn,
+  .pro-settings-top > .btn {
+    width: 100%;
+  }
+
+  .settings-stack {
+    max-width: 100%;
+  }
+
+  .profile-hero {
+    align-items: flex-start !important;
+  }
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+  body {
+    font-size: 15px;
+  }
+
+  .container {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+
+  .hero-banner-frame {
+    height: clamp(170px, 30vh, 260px) !important;
+  }
+
+  .provide-card {
+    min-height: 180px;
+    padding: 22px 18px;
+  }
+
+  .provide-title,
+  .personal-title,
+  .settings-top h2,
+  .pro-settings-top h2 {
+    font-size: clamp(24px, 7vw, 34px) !important;
+  }
+
+  .course-info-row {
+    display: grid;
+    gap: 12px;
+  }
+
+  .sidebar-box,
+  .course-book-box {
+    width: 100%;
+  }
+
+  .custom-tabs {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    white-space: nowrap;
+  }
+
+  .auth-layout {
+    display: block !important;
+  }
+
+  .left-aside {
+    display: none !important;
+  }
+
+  .right-panel {
+    width: 100% !important;
+    min-height: 100vh;
+    padding: 28px 14px !important;
+  }
+
+  .auth-card {
+    width: 100% !important;
+    max-width: 440px;
+    margin-inline: auto;
+  }
+
+  .profile-hero {
+    padding: 18px !important;
+  }
+
+  .profile-avatar {
+    width: 76px !important;
+    height: 76px !important;
+    flex: 0 0 auto;
+  }
+
+  .dash-value {
+    font-size: 26px !important;
+  }
+
+  .edit-avatar-box {
+    flex-direction: column;
+    align-items: flex-start !important;
+  }
+
+  .edit-avatar-preview {
+    width: 74px !important;
+    height: 74px !important;
+  }
+
+  .settings-dropdown-card summary {
+    padding: 16px;
+    font-size: 16px;
+  }
+
+  .settings-dropdown-body {
+    padding: 16px;
+  }
+
+  .notification-panel {
+    top: 74px !important;
+    left: 10px !important;
+    right: 10px !important;
+    width: auto !important;
+    max-width: none !important;
+  }
+
+  .notification-list {
+    max-height: 56vh !important;
+  }
+}
+
+/* Small mobile */
+@media (max-width: 480px) {
+  .container {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .navbar-brand {
+    font-size: 20px !important;
+  }
+
+  .navbar-toggler {
+    padding: 6px 9px;
+  }
+
+  .nav-user-actions {
+    gap: 8px !important;
+  }
+
+  .notification-bell-btn {
+    width: 42px !important;
+    height: 42px !important;
+    min-width: 42px !important;
+  }
+
+  .nav-user-actions .user-menu-dropdown > .btn {
+    max-width: 170px !important;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .hero-banner-frame {
+    height: clamp(155px, 27vh, 220px) !important;
+  }
+
+  .course-title {
+    font-size: 26px !important;
+  }
+
+  .course-subtitle {
+    font-size: 15px !important;
+  }
+
+  .nav-tabs {
+    overflow-x: auto;
+    flex-wrap: nowrap !important;
+    white-space: nowrap;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .nav-tabs .nav-link {
+    padding: 9px 12px;
+  }
+
+  .modal-dialog {
+    margin: 10px auto;
+  }
+
+  .modal-content {
+    border-radius: 18px !important;
+  }
+
+  .btn,
+  .form-control,
+  .form-select {
+    min-height: 42px;
+  }
+}
+
+/* Very small phones */
+@media (max-width: 360px) {
+  .hero-banner-frame {
+    height: 150px !important;
+  }
+
+  .notification-panel {
+    left: 6px !important;
+    right: 6px !important;
+  }
+
+  .nav-user-actions .user-menu-dropdown > .btn {
+    max-width: 145px !important;
+  }
+}
